@@ -1,0 +1,6 @@
+{
+"name":"StudyMate - Student Planner","short_name":"StudyMate","start_url":"./","display":"standalone",
+"background_color":"#f5f7ff","theme_color":"#4f46e5","orientation":"portrait",
+"description":"Student study planner and assignment tracker.",
+"icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

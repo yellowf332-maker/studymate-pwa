@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#4f46e5">
+<meta name="description" content="StudyMate - a student study planner and assignment tracker">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<title>StudyMate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header class="hero">
+  <div>
+    <p class="eyebrow">Student Productivity</p>
+    <h1>StudyMate</h1>
+    <p>Plan your study. Track your work. Stay on top.</p>
+  </div>
+  <button id="installBtn" class="primary" hidden>Install App</button>
+</header>
+
+<section class="grid stats">
+  <div class="card"><span>Subjects</span><strong id="subjectCount">0</strong></div>
+  <div class="card"><span>Assignments</span><strong id="assignmentCount">0</strong></div>
+  <div class="card"><span>Completed</span><strong id="completedCount">0</strong></div>
+</section>
+
+<section class="card">
+<h2>Add Study Item</h2>
+<form id="itemForm">
+  <input id="title" placeholder="e.g. Finish networking lab" required maxlength="80">
+  <select id="subject">
+    <option>Networking</option><option>Programming</option><option>Cybersecurity</option>
+    <option>Database</option><option>English</option><option>Other</option>
+  </select>
+  <input id="date" type="date" required>
+  <button class="primary" type="submit">Add</button>
+</form>
+</section>
+
+<section class="card">
+<div class="section-head"><h2>My Study Plan</h2><button id="clearBtn" class="ghost">Clear completed</button></div>
+<ul id="items"></ul>
+</section>
+
+<footer>StudyMate • Installable PWA • Works offline <span id="status">Ready</span></footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
